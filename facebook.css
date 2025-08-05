@@ -1,0 +1,126 @@
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f2f5;
+  }
+  
+  
+  
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1877f2;
+    padding: 10px 20px;
+    color: #fff;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .search {
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    width: 250px;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+  }
+  
+  .main-content {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .login-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+  }
+  
+  .login-box h2 {
+    margin-bottom: 20px;
+    color: #1c1e21;
+  }
+  
+  .login-box input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+  }
+  
+  .login-box button {
+    background-color: #1877f2;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .login-box .forgot {
+    display: block;
+    text-align: center;
+    margin: 15px 0;
+    color: #1877f2;
+    text-decoration: none;
+  }
+  
+  .create-account {
+    background-color: #42b72a;
+    margin-top: 10px;
+  }
+  
+  .feed {
+    width: 600px;
+  }
+  
+  .post {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+  
+  .post-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .post-header img {
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .post-header h4 {
+    margin-bottom: 3px;
+  }
+  
+  .post img {
+    margin-top: 15px;
+    width: 100%;
+    border-radius: 10px;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
